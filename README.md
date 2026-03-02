@@ -202,16 +202,6 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for code conventions, architecture guid
  
 ---
 
-## Team
-
-| Role | Member |
-|---|---|
-| **HUD Architects (Frontend)** | Dhruv & Chaaki |
-| **Computer Vision Engineer** | Nathan |
-| **Signal Processing Engineer** | Ram |
-
----
-
 <p align="center">
   <sub>Lumina/sub>
 </p>
